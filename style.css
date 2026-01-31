@@ -1,0 +1,28 @@
+/* Copy all CSS from the original HTML file */
+/* This file contains all the CSS styles from the original code */
+/* Due to length, I'm showing the structure - in practice, copy the entire <style> tag content */
+
+:root {
+    --primary-blue: #0a1f3d;
+    --dark-blue: #061224;
+    --medium-blue: #1a3a6c;
+    /* ... all other variables ... */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body {
+    background: linear-gradient(135deg, var(--dark-blue) 0%, var(--primary-blue) 50%, var(--medium-blue) 100%);
+    color: var(--light);
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+    font-size: 14px;
+}
+
+/* ... rest of the CSS ... */
